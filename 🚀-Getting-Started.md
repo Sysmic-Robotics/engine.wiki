@@ -1,3 +1,16 @@
+## ⚙️ Running the System on Windows
+
+To test robot soccer strategies without real hardware, you'll use two components:
+
+- **GrSim (the simulator)** – creates a virtual SSL field with simulated robots and ball physics.
+    
+- **Sysmic Robotics Engine** – acts as the AI/control system for your robots, making decisions and sending commands to the simulator.
+    
+
+These two programs work together: the **engine** decides what the robots should do, and **GrSim** shows the result on a virtual field.
+
+## Download
+
 ### 1️⃣ Download and Open the Simulator (GrSim)
 
 #### 📥 Download GrSim
