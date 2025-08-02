@@ -6,7 +6,7 @@ Ensure you have the following tools and libraries installed before building the 
 
 #### 🧰 Required Tools
 
-- **CMake**: Version **≥ 3.3 and < 4.0**
+- **CMake**: Version **≥ 3.3 and < 4.0** [cmake-3.31.8-windows-x86_64.msi](https://github.com/Kitware/CMake/releases/download/v3.31.8/cmake-3.31.8-windows-x86_64.msi)
     
 - **MinGW** (Windows only): To compile the project using `g++`
     
