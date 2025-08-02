@@ -6,9 +6,9 @@ Ensure you have the following tools and libraries installed before building the 
 
 #### 🧰 Required Tools
 
-- **CMake**: Version **≥ 3.3 and < 4.0** [cmake-3.31.8-windows-x86_64.msi](https://github.com/Kitware/CMake/releases/download/v3.31.8/cmake-3.31.8-windows-x86_64.msi)
+- **CMake**: Version **≥ 3.3 and < 4.0** [Download Link](https://github.com/Kitware/CMake/releases/download/v3.31.8/cmake-3.31.8-windows-x86_64.msi)
     
-- **MinGW** (Windows only): To compile the project using `g++` https://github.com/brechtsanders/winlibs_mingw/releases/download/15.1.0posix-13.0.0-msvcrt-r4/winlibs-x86_64-posix-seh-gcc-15.1.0-mingw-w64msvcrt-13.0.0-r4.zip
+- **MinGW** (Windows only): To compile the project using `g++` [Download Link](https://github.com/brechtsanders/winlibs_mingw/releases/download/15.1.0posix-13.0.0-msvcrt-r4/winlibs-x86_64-posix-seh-gcc-15.1.0-mingw-w64msvcrt-13.0.0-r4.zip)
     
 - **Qt 6**: Must include the following components:
     
