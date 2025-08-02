@@ -10,7 +10,7 @@ Ensure you have the following tools and libraries installed before building the 
     
 - **MinGW** (Windows only): To compile the project using `g++` [Download Link](https://github.com/brechtsanders/winlibs_mingw/releases/download/15.1.0posix-13.0.0-msvcrt-r4/winlibs-x86_64-posix-seh-gcc-15.1.0-mingw-w64msvcrt-13.0.0-r4.zip)
     
-- **Qt 6**: Must include the following components:
+- **Qt 6**: Must include the following components: [Download Link](https://www.qt.io/download-qt-installer-oss)
     
     - `QtSerialPort`
         
