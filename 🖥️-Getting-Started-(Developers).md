@@ -1,4 +1,7 @@
 Welcome to the CondorSSL: Engine — a low-level control software designed for the RoboCup Small Size League (SSL). Built with C++, Qt6, and Lua scripting, it serves as the core control and debugging for Sysmic Robotics' autonomous robot systems.
+### 1. Clone the repository 
+
+``` git clone https://github.com/Sysmic-Robotics/engine.git ```
 
 ### 2. Install Dependencies
 
